@@ -1,0 +1,24 @@
+.container {
+  padding: 24px;
+}
+
+.statsRow {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.filterCard {
+  margin-bottom: 16px;
+}
+
+.tableCard {
+  margin-bottom: 16px;
+}
+
+.detailStats {
+  margin-bottom: 16px;
+}
+
+.descriptions {
+  margin-top: 16px;
+}
